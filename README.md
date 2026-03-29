@@ -1,9 +1,9 @@
-# ProductManager — Full Stack REST API Project
+# Product Manager — Full Stack REST API Project
 
 A full-stack web application with JWT authentication, role-based access control, and a complete Products CRUD system.
 
 **Backend:** Node.js · Express.js · MySQL · JWT · bcrypt  
-**Frontend:** React.js · Vite · Tailwind CSS · Axios
+**Frontend:** React.js · Vite · CSS · Axios
 
 ---
 
