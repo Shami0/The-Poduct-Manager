@@ -298,6 +298,3 @@ npm run preview # Preview the production build locally
 
 ---
 
-## License
-
-MIT — free to use for learning and personal projects.
