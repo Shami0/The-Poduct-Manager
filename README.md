@@ -296,5 +296,3 @@ npm run build   # Build for production (outputs to dist/)
 npm run preview # Preview the production build locally
 ```
 
----
-
